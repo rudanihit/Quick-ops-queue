@@ -51,6 +51,6 @@ Requests are processed by priority, then `createdAt`, then ID. Among agents with
 
 ## Project status
 
-Time spent: About 10 minutes on implementation, testing, and packaging.
+Time spent: About 2.5 hours on implementation, testing, and packaging.
 
 Not included: authentication, a live deployment, a database migration framework, or end-to-end browser tests.
